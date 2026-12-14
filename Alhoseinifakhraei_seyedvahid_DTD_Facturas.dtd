@@ -1,0 +1,49 @@
+<!-- DTD externo para validar el XML de facturas. -->
+<!ELEMENT tienda (factura+)>
+<!ATTLIST tienda
+    xmlns:xsi CDATA #IMPLIED
+    xsi:noNamespaceSchemaLocation CDATA #IMPLIED>
+
+<!ELEMENT factura (productos, formularios, fecha_envio)>
+<!ATTLIST factura
+    numero ID #REQUIRED
+    dni_cliente CDATA #REQUIRED>
+
+<!ELEMENT productos (producto+)>
+
+<!ELEMENT producto (marca, nombre, tipo_producto, componentes, tamano_peso, precio, observaciones?)>
+<!ATTLIST producto
+    proveedor CDATA #REQUIRED
+    tipo (alimentacion|cosmetica|herbolario|limpieza) #REQUIRED
+    nacional (si|no) #REQUIRED>
+
+<!ELEMENT marca (#PCDATA)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT tipo_producto (#PCDATA)>
+<!ELEMENT componentes (componente+)>
+<!ELEMENT componente (#PCDATA)>
+<!ELEMENT tamano_peso (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT observaciones (#PCDATA)>
+
+<!ELEMENT formularios (formulario+)>
+
+<!ELEMENT formulario (nombre_cliente, apellidos_cliente, email, telefonos_moviles, telefonos_fijos, domicilio, fecha_nacimiento, dni, sexo, observaciones?)>
+<!ATTLIST formulario
+    dni_cliente CDATA #REQUIRED>
+
+<!ELEMENT nombre_cliente (#PCDATA)>
+<!ELEMENT apellidos_cliente (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT telefonos_moviles (telefono_movil+)>
+<!ELEMENT telefono_movil (#PCDATA)>
+<!ELEMENT telefonos_fijos (telefono_fijo+)>
+<!ELEMENT telefono_fijo (#PCDATA)>
+<!ELEMENT domicilio (#PCDATA)>
+<!ELEMENT fecha_nacimiento (#PCDATA)>
+<!ELEMENT dni (#PCDATA)>
+<!ELEMENT sexo (#PCDATA)>
+
+<!ELEMENT fecha_envio (#PCDATA)>
+<!ATTLIST fecha_envio
+    modo_envio (correos|recogida_en_tienda) #REQUIRED>

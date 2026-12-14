@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--<?xml-stylesheet type="text/xsl" href="Alhoseinifakhraei_seyedvahid_LIMPIEZA.xsl"?>  -->
+<!-- He explicado en el archivo LEEME.txt los pasos que he seguido para generar automáticamente
+     las páginas HTML a partir del fichero XML y las hojas XSLT. -->
+
+<!--
+    Fichero XML de productos de la tienda "Verde que te quiero verde".
+    Este documento contiene los datos utilizados por las transformaciones XSLT
+    para generar las páginas HTML de cada categoría de productos.
+-->
+<tienda nombre="Verde que te quiero verde">
+
+    <productos>
+        
+        
+        <producto referencia="ALI001" categoria="alimentacion">
+            <nombre>Avena integral ecológica</nombre>
+            <descripcion>Copos de avena integral procedentes de agricultura ecológica.</descripcion>
+            <precio>3.50</precio>
+            <imagen>img/AvenaIntegral.png</imagen>
+            <alt>Avena integral ecológica</alt>
+        </producto>
+
+        <producto referencia="ALI002" categoria="alimentacion">
+            <nombre>Aceite de oliva virgen extra bio</nombre>
+            <descripcion>Aceite de oliva ecológico de producción nacional.</descripcion>
+            <precio>8.90</precio>
+            <imagen>img/AceiteDeOliva.png</imagen>
+            <alt>Aceite de oliva virgen extra bio</alt>
+        </producto>
+        <producto referencia="ALI003" categoria="alimentacion">
+            <nombre>Mermelada de fresa sin azúcar</nombre>
+            <descripcion>Mermelada elaborada con fruta ecológica y sin azúcares añadidos.</descripcion>
+            <precio>4.20</precio>
+            <imagen>img/MermeladaDeFresa.png</imagen>
+            <alt>Mermelada de fresa sin azúcar</alt>
+        </producto>
+
+        <producto referencia="COS001" categoria="cosmetica">
+            <nombre>Champú sólido de romero</nombre>
+            <descripcion>Champú sin envase plástico, ideal para cabello normal.</descripcion>
+            <precio>6.80</precio>
+            <imagen>img/ChampuSolidoRomero.png</imagen>
+            <alt>Champú sólido de romero</alt>
+        </producto>
+
+        <producto referencia="COS002" categoria="cosmetica">
+            <nombre>Crema facial ecológica</nombre>
+            <descripcion>Crema hidratante con ingredientes naturales para uso diario.</descripcion>
+            <precio>12.50</precio>
+            <imagen>img/CremaFacialEcologica.png</imagen>
+            <alt>Crema facial ecológica</alt>
+        </producto>
+
+        <producto referencia="COS003" categoria="cosmetica">
+            <nombre>Jabón natural de lavanda</nombre>
+            <descripcion>Jabón artesanal con aceite vegetal y aroma de lavanda.</descripcion>
+            <precio>3.95</precio>
+            <imagen>img/JabonDeLavanda.png</imagen>
+            <alt>Jabón natural de lavanda</alt>
+        </producto>
+
+        <producto referencia="HER001" categoria="herbolario">
+            <nombre>Infusión digestiva</nombre>
+            <descripcion>Mezcla de hierbas naturales con manzanilla, hinojo y menta.</descripcion>
+            <precio>4.75</precio>
+            <imagen>img/InfusionDigestiva.png</imagen>
+            <alt>Infusión digestiva</alt>
+        </producto>
+        <producto referencia="HER002" categoria="herbolario">
+            <nombre>Miel de tomillo</nombre>
+            <descripcion>Miel natural de producción local con aroma intenso.</descripcion>
+            <precio>7.40</precio>
+            <imagen>img/MielDeTomillo.png</imagen>
+            <alt>Miel de tomillo</alt>
+        </producto>
+
+        <producto referencia="HER003" categoria="herbolario">
+            <nombre>Té verde ecológico</nombre>
+            <descripcion>Té verde de cultivo ecológico con sabor suave.</descripcion>
+            <precio>5.10</precio>
+            <imagen>img/TeVerde.png</imagen>
+            <alt>Té verde ecológico</alt>
+        </producto>
+
+        <producto referencia="LIM001" categoria="limpieza">
+            <nombre>Detergente ecológico</nombre>
+            <descripcion>Detergente biodegradable para ropa blanca y de color.</descripcion>
+            <precio>6.30</precio>
+            <imagen>img/DetergenteEcologico.png</imagen>
+            <alt>Detergente ecológico</alt>
+        </producto>
+
+        <producto referencia="LIM002" categoria="limpieza">
+            <nombre>Estropajo vegetal</nombre>
+            <descripcion>Estropajo de fibras naturales, reutilizable y compostable.</descripcion>
+            <precio>2.50</precio>
+            <imagen>img/EstropajoVegetal.png</imagen>
+            <alt>Estropajo vegetal</alt>
+        </producto>
+        <producto referencia="LIM003" categoria="limpieza">
+            <nombre>Limpiador multiusos natural</nombre>
+            <descripcion>Producto de limpieza para superficies, sin sustancias agresivas.</descripcion>
+            <precio>3.90</precio>
+            <imagen>img/LimpiadorNatural.png</imagen>
+            <alt>Limpiador multiusos natural</alt>
+        </producto>
+
+    </productos>
+
+</tienda>

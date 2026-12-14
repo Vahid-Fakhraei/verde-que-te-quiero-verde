@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XML Schema para validar el fichero de facturas. -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="tienda">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="factura" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="productos">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="producto" maxOccurs="unbounded">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="marca" type="xs:string"/>
+                                                    <xs:element name="nombre" type="xs:string"/>
+                                                    <xs:element name="tipo_producto" type="xs:string"/>
+                                                    <xs:element name="componentes">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="componente" type="xs:string" maxOccurs="unbounded"/>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="tamano_peso" type="xs:string"/>
+                                                    <xs:element name="precio" type="xs:decimal"/>
+                                                    <xs:element name="observaciones" type="xs:string" minOccurs="0"/>
+                                                </xs:sequence>
+                                                <xs:attribute name="proveedor" type="xs:string" use="required"/>
+                                                <xs:attribute name="tipo" use="required">
+                                                    <xs:simpleType>
+                                                        <xs:restriction base="xs:string">
+                                                            <xs:enumeration value="alimentacion"/>
+                                                            <xs:enumeration value="cosmetica"/>
+                                                            <xs:enumeration value="herbolario"/>
+                                                            <xs:enumeration value="limpieza"/>
+                                                        </xs:restriction>
+                                                    </xs:simpleType>
+                                                </xs:attribute>
+                                                <xs:attribute name="nacional" use="required">
+                                                    <xs:simpleType>
+                                                        <xs:restriction base="xs:string">
+                                                            <xs:enumeration value="si"/>
+                                                            <xs:enumeration value="no"/>
+                                                        </xs:restriction>
+                                                    </xs:simpleType>
+                                                </xs:attribute>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+
+                            <xs:element name="formularios">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="formulario" maxOccurs="unbounded">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="nombre_cliente" type="xs:string"/>
+                                                    <xs:element name="apellidos_cliente" type="xs:string"/>
+                                                    <xs:element name="email" type="xs:string"/>
+                                                    <xs:element name="telefonos_moviles">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="telefono_movil" type="xs:string" maxOccurs="unbounded"/>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="telefonos_fijos">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="telefono_fijo" type="xs:string" maxOccurs="unbounded"/>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="domicilio" type="xs:string"/>
+                                                    <xs:element name="fecha_nacimiento" type="xs:date"/>
+                                                    <xs:element name="dni" type="xs:string"/>
+                                                    <xs:element name="sexo" type="xs:string"/>
+                                                    <xs:element name="observaciones" type="xs:string" minOccurs="0"/>
+                                                </xs:sequence>
+                                                <xs:attribute name="dni_cliente" type="xs:string" use="required"/>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+
+                            <xs:element name="fecha_envio">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="xs:date">
+                                            <xs:attribute name="modo_envio" use="required">
+                                                <xs:simpleType>
+                                                    <xs:restriction base="xs:string">
+                                                        <xs:enumeration value="correos"/>
+                                                        <xs:enumeration value="recogida_en_tienda"/>
+                                                    </xs:restriction>
+                                                </xs:simpleType>
+                                            </xs:attribute>
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="numero" type="xs:ID" use="required"/>
+                        <xs:attribute name="dni_cliente" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

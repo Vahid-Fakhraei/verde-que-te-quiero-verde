@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Seyedvahid Alhoseinifakhraei"> 
+    <meta name="description"  content="TRABAJO FINAL.">
+    <title>Contáctanos - Verde que te quiero verde</title>
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+    <!-- Cabecera con logo de la tienda -->
+    <header>
+        <img src="img/Logo.png" alt="Logo Verde que te quiero verde" class="logo">
+
+        <h1>Página web de la tienda  de productos ecológicos</h1>
+        <h2>Contáctanos</h2>
+        
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            
+            <li><a href="#">Productos</a>
+                <ul class="submenu">
+
+                    <li><a href="alimentacion.html">Alimentación</a></li>
+                    <li><a href="cosmetica.html">Cosmética</a></li>
+                    <li><a href="herbolario.html">Herbolario</a></li>
+                    <li><a href="limpieza.html">Limpieza y hogar</a></li>
+                </ul>
+            </li>
+
+            <li><a href="promociones.html">Promociones</a></li>
+            <li><a href="contactanos.html">Contáctanos</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="horario.html">Horario</a></li>
+        </ul>
+    </nav>
+
+    <main class="pagina-estrecha">
+
+        <section>
+
+            <h3>Formulario de contacto y pedido</h3>
+            <p>Rellena este formulario para consultar un pedido. Los campos con * son obligatorio.</p>
+
+            <!-- Formulario con datos del cliente, contacto, envío y resumen del pedido -->
+
+            <form action="#" method="post">
+                <fieldset>
+
+                    <legend>Datos del cliente</legend>
+                    <label for="nombre">*Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="apellidos">*Apellidos:</label>
+                    <input type="text" id="apellidos" name="apellidos" required>
+
+                    <label for="dni">*DNI:</label>
+                    <input type="text" id="dni" name="dni" required>
+
+                    <label for="fecha_nacimiento">*Fecha de nacimiento:</label>
+                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento"  required>
+
+                    <label for="sexo">*Sexo:</label>
+                    <select id="sexo" name="sexo" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="hombre">Hombre</option>
+                        <option value="mujer">Mujer</option>
+                        <option value="otro">Otro</option>
+                        <option value="no_indica">Prefiero no indicarlo</option>
+                    </select>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Datos de contacto</legend>
+                    <label for="email">*Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="nombre@example.com" required>
+
+                    <label for="telefonos_moviles">*Teléfonos móviles:</label>
+                    <textarea id="telefonos_moviles" name="telefonos_moviles" rows="2"
+                    placeholder="Ej: 6XX XXX XXX" required></textarea>
+
+                    <label for="telefono_fijo">Teléfono fijo:</label>
+                    <input type="tel" id="telefono_fijo" name="telefono_fijo" placeholder="Ej: 9XX XXX XXX">
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Datos de envío</legend>
+
+                    
+                    <label for="domicilio">*Domicilio:</label>
+                    <textarea id="domicilio" name="domicilio" rows="2"
+                            placeholder="Ej: Calle Ejemplo, 1, Málaga" required></textarea>
+
+                    <label for="tipo_envio">*Tipo de envío:</label>
+                    <select id="tipo_envio" name="tipo_envio" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="tienda">Recogida en tienda</option>
+                        <option value="correos">Envío por correos</option>
+                        
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Resumen del pedido</legend>
+
+                    <label for="referencias">*Referencias de productos y cantidad:</label>
+                    <textarea id="referencias" name="referencias" rows="5"
+                                 placeholder="Ej: ALI001 x 2, COS002 x 1, HER003 x 3" required></textarea>
+
+                    <label for="observaciones">Observaciones:</label>
+                    <textarea id="observaciones" name="observaciones" rows="4"></textarea>
+                </fieldset>
+
+                <button type="submit">Enviar consulta</button>
+            </form>
+        </section>
+
+    </main>
+    <footer>
+
+        <p>&copy; 2026 Verde que te quiero verde. Todos los derechos reservados.</p>
+        <p>Diseño y desarrollo web realizado por la empresa WEBGOLD.</p>
+    </footer>
+</body>
+</html>

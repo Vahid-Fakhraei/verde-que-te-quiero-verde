@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tienda SYSTEM "Alhoseinifakhraei_seyedvahid_DTD_Facturas.dtd">
+<!-- Fichero XML válido de facturas de la tienda ecológica. -->
+<tienda xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="Alhoseinifakhraei_seyedvahid_XSD_Facturas.xsd">
+    
+    <factura numero="F001" dni_cliente="12345678A">
+
+        <productos>
+            <producto proveedor="EcoCampo" tipo="alimentacion" nacional="si">
+                <marca>BioDesayuno</marca>
+                <nombre>Avena integral ecológica</nombre>
+                <tipo_producto>Alimentación</tipo_producto>
+                <componentes>
+                    <componente>Avena integral</componente>
+                    <componente>Fibra natural</componente>
+                </componentes>
+                <tamano_peso>500 g</tamano_peso>
+                <precio>3.50</precio>
+                <observaciones>Producto apto para desayunos saludables.</observaciones>
+            </producto>
+
+            <producto proveedor="LimpioVerde" tipo="limpieza" nacional="si">
+                <marca>CasaBio</marca>
+                <nombre>Detergente ecológico</nombre>
+                <tipo_producto>Limpieza y hogar</tipo_producto>
+                <componentes>
+                    <componente>Jabón vegetal</componente>
+                    <componente>Esencia natural</componente>
+                </componentes>
+                <tamano_peso>1 L</tamano_peso>
+                <precio>6.30</precio>
+            </producto>
+
+        </productos>
+
+        <formularios>
+
+            <formulario dni_cliente="12345678A">
+                <nombre_cliente>Laura</nombre_cliente>
+                <apellidos_cliente>García López</apellidos_cliente>
+                <email>laura.garcia@example.com</email>
+                <telefonos_moviles>
+                    <telefono_movil>600111222</telefono_movil>
+                </telefonos_moviles>
+                <telefonos_fijos>
+                    <telefono_fijo>952000111</telefono_fijo>
+                </telefonos_fijos>
+                <domicilio>Calle Verde 10, Málaga</domicilio>
+                <fecha_nacimiento>1994-04-12</fecha_nacimiento>
+                <dni>12345678A</dni>
+                <sexo>Mujer</sexo>
+                <observaciones>Prefiere entrega por la tarde.</observaciones>
+            </formulario>
+        </formularios>
+
+        <fecha_envio modo_envio="correos">2026-05-15</fecha_envio>
+    </factura>
+
+    <factura numero="F002" dni_cliente="87654321B">
+        <productos>
+
+            <producto proveedor="NaturalCare" tipo="cosmetica" nacional="no">
+                <marca>EcoPiel</marca>
+                <nombre>Crema facial ecológica</nombre>
+                <tipo_producto>Cosmética</tipo_producto>
+                <componentes>
+                    <componente>Aloe vera</componente>
+                    <componente>Aceite de almendras</componente>
+                </componentes>
+                <tamano_peso>50 ml</tamano_peso>
+                <precio>12.50</precio>
+            </producto>
+            <producto proveedor="HerboSur" tipo="herbolario" nacional="si">
+                <marca>HerboVida</marca>
+                <nombre>Infusión digestiva</nombre>
+                <tipo_producto>Herbolario</tipo_producto>
+                <componentes>
+                    <componente>Manzanilla</componente>
+                    <componente>Menta</componente>
+                    <componente>Hinojo</componente>
+                </componentes>
+                <tamano_peso>30 filtros</tamano_peso>
+                <precio>4.75</precio>
+                <observaciones>Recomendada después de las comidas.</observaciones>
+            </producto>
+
+        </productos>
+
+        <formularios>
+            <formulario dni_cliente="87654321B">
+                <nombre_cliente>Carlos</nombre_cliente>
+                <apellidos_cliente>Martín Ruiz</apellidos_cliente>
+                <email>carlos.martin@example.com</email>
+                <telefonos_moviles>
+                    <telefono_movil>611222333</telefono_movil>
+                    <telefono_movil>622333444</telefono_movil>
+                </telefonos_moviles>
+                <telefonos_fijos>
+                    <telefono_fijo>952111222</telefono_fijo>
+                </telefonos_fijos>
+                <domicilio>Avenida Natural 22, Sevilla</domicilio>
+                <fecha_nacimiento>1988-11-03</fecha_nacimiento>
+                <dni>87654321B</dni>
+                <sexo>Hombre</sexo>
+            </formulario>
+        </formularios>
+
+        <fecha_envio modo_envio="recogida_en_tienda">2026-05-16</fecha_envio>
+    </factura>
+
+    <factura numero="F003" dni_cliente="11223344C">
+
+        <productos>
+            <producto proveedor="EcoCampo" tipo="alimentacion" nacional="si">
+                <marca>OleumBio</marca>
+                <nombre>Aceite de oliva virgen extra bio</nombre>
+                <tipo_producto>Alimentación</tipo_producto>
+                <componentes>
+                    <componente>Aceituna ecológica</componente>
+                </componentes>
+                <tamano_peso>750 ml</tamano_peso>
+                <precio>8.90</precio>
+            </producto>
+        </productos>
+        <formularios>
+
+            <formulario dni_cliente="11223344C">
+                <nombre_cliente>Ana</nombre_cliente>
+                <apellidos_cliente>Pérez Molina</apellidos_cliente>
+                <email>ana.perez@example.com</email>
+                <telefonos_moviles>
+                    <telefono_movil>633444555</telefono_movil>
+                </telefonos_moviles>
+                <telefonos_fijos>
+                    <telefono_fijo>952222333</telefono_fijo>
+                    <telefono_fijo>952333444</telefono_fijo>
+                </telefonos_fijos>
+                <domicilio>Plaza Eco 5, Granada</domicilio>
+                <fecha_nacimiento>1999-02-20</fecha_nacimiento>
+                <dni>11223344C</dni>
+                <sexo>Mujer</sexo>
+            </formulario>
+            
+        </formularios>
+
+        <fecha_envio modo_envio="correos">2026-05-18</fecha_envio>
+
+    </factura>
+    
+    
+</tienda>
